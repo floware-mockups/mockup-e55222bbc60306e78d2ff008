@@ -1,0 +1,281 @@
+{
+  "title": "Catalogo dei corsi di formazione",
+  "description": "Consulta i corsi interni, verifica date e disponibilità dei posti e tieni traccia delle iscrizioni.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "corsi-disponibili",
+      "title": "Corsi disponibili",
+      "description": "Panoramica dei corsi in programma e dei posti ancora liberi.",
+      "metrics": [
+        {
+          "label": "Corsi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "47"
+        },
+        {
+          "label": "Iscrizioni aperte",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara per i servizi",
+          "Comunicazione",
+          "Lumo Riva",
+          "12/06/2026",
+          "8"
+        ],
+        [
+          "Organizzare il lavoro in gruppo",
+          "Organizzazione",
+          "Vela Neri",
+          "15/06/2026",
+          "5"
+        ],
+        [
+          "Dati e tabelle per l'ufficio",
+          "Competenze digitali",
+          "Nubi Sarti",
+          "18/06/2026",
+          "7"
+        ],
+        [
+          "Accoglienza allo sportello",
+          "Servizi",
+          "Timo Lari",
+          "22/06/2026",
+          "4"
+        ],
+        [
+          "Gestione degli archivi correnti",
+          "Organizzazione",
+          "Leda Mori",
+          "25/06/2026",
+          "6"
+        ],
+        [
+          "Presentazioni essenziali",
+          "Comunicazione",
+          "Rivo Fanti",
+          "29/06/2026",
+          "3"
+        ],
+        [
+          "Strumenti digitali condivisi",
+          "Competenze digitali",
+          "Mira Sola",
+          "02/07/2026",
+          "9"
+        ],
+        [
+          "Progettare riunioni efficaci",
+          "Organizzazione",
+          "Elio Vanni",
+          "06/07/2026",
+          "5"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "calendario-formativo",
+      "title": "Calendario formativo",
+      "description": "Appuntamenti didattici ordinati per data, con fascia oraria e sede inventata.",
+      "metrics": [
+        {
+          "label": "Sessioni elencate",
+          "value": "8"
+        },
+        {
+          "label": "Sessioni in presenza",
+          "value": "5"
+        },
+        {
+          "label": "Sessioni a distanza",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Corso",
+        "Docente",
+        "Ora",
+        "Modalità"
+      ],
+      "rows": [
+        [
+          "12/06/2026",
+          "Scrittura chiara per i servizi",
+          "Lumo Riva",
+          "09:00",
+          "Presenza · Sala Loto"
+        ],
+        [
+          "15/06/2026",
+          "Organizzare il lavoro in gruppo",
+          "Vela Neri",
+          "10:00",
+          "Presenza · Sala Vela"
+        ],
+        [
+          "18/06/2026",
+          "Dati e tabelle per l'ufficio",
+          "Nubi Sarti",
+          "09:30",
+          "Distanza"
+        ],
+        [
+          "22/06/2026",
+          "Accoglienza allo sportello",
+          "Timo Lari",
+          "14:00",
+          "Presenza · Sala Loto"
+        ],
+        [
+          "25/06/2026",
+          "Gestione degli archivi correnti",
+          "Leda Mori",
+          "09:00",
+          "Distanza"
+        ],
+        [
+          "29/06/2026",
+          "Presentazioni essenziali",
+          "Rivo Fanti",
+          "11:00",
+          "Presenza · Sala Bruma"
+        ],
+        [
+          "02/07/2026",
+          "Strumenti digitali condivisi",
+          "Mira Sola",
+          "09:30",
+          "Distanza"
+        ],
+        [
+          "06/07/2026",
+          "Progettare riunioni efficaci",
+          "Elio Vanni",
+          "10:00",
+          "Presenza · Sala Vela"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Corso",
+        "Docente",
+        "Ora",
+        "Modalità"
+      ]
+    },
+    {
+      "id": "iscrizioni-corsi",
+      "title": "Iscrizioni ai corsi",
+      "description": "Elenco delle richieste di partecipazione e del loro stato.",
+      "metrics": [
+        {
+          "label": "Iscrizioni registrate",
+          "value": "8"
+        },
+        {
+          "label": "Confermate",
+          "value": "5"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero iscrizione",
+        "Corso",
+        "Partecipante",
+        "Data richiesta",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "IS-26041",
+          "Scrittura chiara per i servizi",
+          "Lumo Riva",
+          "03/06/2026",
+          "Confermata"
+        ],
+        [
+          "IS-26042",
+          "Organizzare il lavoro in gruppo",
+          "Nubi Fiori",
+          "03/06/2026",
+          "Confermata"
+        ],
+        [
+          "IS-26043",
+          "Dati e tabelle per l'ufficio",
+          "Timo Valli",
+          "04/06/2026",
+          "In attesa"
+        ],
+        [
+          "IS-26044",
+          "Accoglienza allo sportello",
+          "Vela Lodi",
+          "04/06/2026",
+          "Confermata"
+        ],
+        [
+          "IS-26045",
+          "Gestione degli archivi correnti",
+          "Mira Neri",
+          "05/06/2026",
+          "Annullata"
+        ],
+        [
+          "IS-26046",
+          "Presentazioni essenziali",
+          "Elio Sarti",
+          "05/06/2026",
+          "In attesa"
+        ],
+        [
+          "IS-26047",
+          "Strumenti digitali condivisi",
+          "Leda Riva",
+          "06/06/2026",
+          "Confermata"
+        ],
+        [
+          "IS-26048",
+          "Progettare riunioni efficaci",
+          "Rivo Mori",
+          "06/06/2026",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Numero iscrizione",
+        "Corso",
+        "Partecipante",
+        "Data richiesta",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
